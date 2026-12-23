@@ -17,3 +17,45 @@ Permettere all’utente di:
 
 Implementare l’algoritmo per la simulazione del dizionario ed effettuare almeno un test per ognuna delle opzioni richieste dall’utente.
 
+# Istruzioni
+
+## Codice C
+Tutti i programmi devono contenere
+- un insieme di commenti iniziali che spiega brevemente le finalità del programma;
+- un insieme di commenti all’inizio di ogni function che spiega le finalità della function e il significato dei parametri di input output (specifiche della function).
+- devono essere corredati da un insieme di almeno 3 esecuzioni per testare il programma con diversi dati di input.
+
+## Consegna progetto
+
+Lo studente deve consegnare al docente una UNICA relazione organizzata come documento di testo con contenuti multimediali (e.g., testo, immagini, video). Deve essere inviato, tramite la chat di Teams dei docenti, un link relativo alla cartella denominata Relazione_Cognome_Nome sullo spazio personale dello studente della piattaforma Microsoft OneDrive. 
+
+La cartella deve contenere:
+- un file (ad esempio usando Microsoft word o Apple Pages) che è il documento di testo con conenuti multimediali;
+- una cartella C contenente i file sorgente del progetto (.c, .h);
+- il testo della prova inviata dal docente in formato .pdf ;
+- altre cartelle eventualmente generate per il documento.
+
+La relazione deve contenere necessariamente almeno
+- il testo della prova inviata dal docente;
+- il testo dei programmi C (sorgente);
+- l’output e la descrizione dei test di esecuzione
+
+I test devono essere almeno tre per ogni programma, devono essere salvati come “print screen” e come figure nel documento di testo. Devono essere corredati da una descrizione per l’interpretazione dei risultati del test.
+
+La relazione deve riportare chiaramente il nome e cognome dell’allievo e la sua matricola.
+
+### Modalità di consegna del progetto
+Il progetto va consegnato ai Proff. Angelo Ciaramella e Paola Barra o tramite la chat di Teams. 
+
+Indicare 
+```
+    oggetto: Consegna progetto di Programmazione 1 e Lab 
+    corpo:
+        nome:
+        cognome: 
+        matricola: 
+        CFU:
+        link della cartella OneDrive del progetto (cartella: Relazione_Cognome_Nome)
+```
+
+NON SARANNO ESAMINATI PROGETTI DIFFORMI DA QUANTO PRECISATO.
